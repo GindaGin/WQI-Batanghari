@@ -34,17 +34,17 @@ const groundTruthSlides = [
   {
     image: 'sangatbaik1.png',
     caption: 'Kategori Sangat Baik Titik 1',
-    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat dan minim aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Tidak terlihat adanya aktivitas tambang, pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan parameter-parameter kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
+    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat dan minim aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Tidak terlihat adanya aktivitas tambang, pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan variabel-variabel kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
   },
   {
     image: 'sangatbaik2.png',
     caption: 'Kategori Sangat Baik Titik 2',
-    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat. Namun, terdapat aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Terdapat aktivitas tambang, namun tidak terlalu dekat dengan titik “Sangat Baik”, tidak terdapat pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan parameter-parameter kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
+    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat. Namun, terdapat aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Terdapat aktivitas tambang, namun tidak terlalu dekat dengan titik “Sangat Baik”, tidak terdapat pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan variabel-variabel kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
   },
   {
     image: 'sangatbaik3.png',
     caption: 'Kategori Sangat Baik Titik 3',
-    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat. Namun, terdapat aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Terdapat aktivitas tambang, namun tidak terlalu dekat dengan titik “Sangat Baik”, tidak terdapat pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan parameter-parameter kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
+    caption2: 'Titik ini terletak di aliran utama Sungai Batang Hari, dengan posisi geografis yang dikelilingi oleh tutupan vegetasi lebat. Namun, terdapat aktivitas antropogenik di sekitarnya. Berdasarkan hasil interpretasi citra dari Google Earth Engine, air pada lokasi ini tampak bersih secara visual, dengan warna coklat muda yang cenderung merata. Hal ini menunjukkan tingkat kekeruhan yang relatif rendah dibandingkan dengan lokasi lain. Terdapat aktivitas tambang, namun tidak terlalu dekat dengan titik “Sangat Baik”, tidak terdapat pemukiman padat, maupun aliran limbah domestik di sekitar area ini. Kategori “Sangat Baik” pada titik ini mencerminkan variabel-variabel kualitas air berada dekat dengan nilai idealnya, baik dari sisi pH, TSS, TDS, EC, maupun klorofil-a. Temuan ini memperlihatkan bahwa segmen tertentu dari Sungai Batang Hari masih memiliki kondisi ekologis yang relatif terjaga berdasarkan 5 variabel yang digunakan, terutama pada bagian-bagian yang berada jauh dari gangguan antropogenik.'
   },
   {
     image: 'baik1.png',
@@ -139,7 +139,7 @@ Di Provinsi Jambi banyak terjadi kasus Penambangan Emas Tanpa Izin, bahkan Komis
   {
     title: 'Lokasi Penelitian',
     description:
-      'Penelitian ini dilakukan di wilayah Kecamatan Tebo Tengah, Kabupaten Tebo, Provinsi Jambi  Tahun 2024. Unit analisis yang digunakan adalah berupa piksel data raster dengan ukuran 20 meter. Penyusunan indeks komposit menggunakan 6 indikator. Semua indikator tersebut merupakan data citra satelit (spasial). Peta wilayah Kecamatan Tebo Tengah, Kabupaten Tebo, Provinsi Jambi (-1.5227549, 102.4839212).',
+      'Penelitian ini dilakukan di wilayah Kecamatan Tebo Tengah, Kabupaten Tebo, Provinsi Jambi  Tahun 2024. Unit analisis yang digunakan adalah berupa piksel data raster dengan ukuran 20 meter. Penyusunan indeks kualitas air menggunakan 5 variabel. Semua variabel tersebut merupakan data citra satelit (spasial). Peta wilayah Kecamatan Tebo Tengah, Kabupaten Tebo, Provinsi Jambi (-1.5227549, 102.4839212).',
     speech:
       'Penelitian ini dilakukan di daerah pertambangan emas ilegal. Data lokasi pertambangan emas ilegal diperoleh melalui Polda Jambi.',
   },
@@ -266,7 +266,7 @@ speech:
 ]
 ,
   speech:
-    <>Penelitian ini menggunakan 6 variabel, yaitu <i>Dissolved Oxygen</i> (DO), <i>Electrical Conductivity</i> (EC), <i>Total Dissolved Solids</i> (TDS), <i>Chlorophyll–a</i>, <i>Turbidity</i>, dan pH.</>,
+    <>Penelitian ini menggunakan 5 variabel, yaitu <i>Chlorophyll–a</i>, <i>Electrical Conductivity</i> (EC), <i>Total Dissolved Solids</i> (TDS), pH, dan <i>Turbidity</i>.</>,
       
   }
 ,
@@ -363,8 +363,8 @@ speech:
 
           {/* PENJELASAN GAMBAR 2 */}
           <p>
-            Radar chart di atas menjelaskan perbedaan karakteristik kualitas air antara lima klaster yang diidentifikasi. Setiap klaster diwakili oleh satu garis berwarna yang membentuk poligon tertutup, memperlihatkan karakteristik khas tiap kelompok berdasarkan nilai relatif dari kelima parameter tersebut. Poligon yang lebih besar mengindikasikan nilai parameter yang lebih tinggi, sedangkan poligon yang kecil mencerminkan nilai yang lebih rendah. Klaster 1 (biru) secara konsisten menunjukkan nilai tertinggi di seluruh parameter, yang mengindikasikan bahwa area yang termasuk dalam klaster ini memiliki kualitas air yang cenderung buruk, dengan kandungan padatan tersuspensi (TSS), padatan terlarut (TDS), konduktivitas listrik (EC), dan kandungan klorofil-a (CHLA) yang tinggi, serta pH yang relatif tinggi dibandingkan klaster lain. Klaster 2 (oranye), sebaliknya, memiliki nilai parameter yang jauh lebih rendah, menunjukkan kondisi kualitas air yang relatif lebih baik di antara semua klaster. Klaster 3 (hijau) dan Klaster 4 (merah) berada di tengah-tengah antara Klaster 1 dan 2, dengan Klaster 3 cenderung lebih tinggi dari Klaster 4 pada hampir semua parameter. Sementara itu, Klaster 5 (ungu) merupakan klaster dengan nilai parameter paling rendah secara ekstrem.
-            Namun, berdasarkan peta dan radar chart, hasil ini menunjukkan beberapa keterbatasan, yang menandakan bahwa metode ini belum berhasil merepresentasikan kondisi kualitas air secara optimal di wilayah studi. Pertama, berdasarkan radar chart, Klaster 3 memiliki nilai rata-rata parameter yang tergolong tinggi, tidak jauh berbeda dengan Klaster 1. Namun secara spasial, Klaster 3 mendominasi badan sungai utama, yang berarti sungai digabung dalam satu klaster, sehingga kurang mencerminkan karakteristik airnya.          
+            Radar chart di atas menjelaskan perbedaan karakteristik kualitas air antara lima klaster yang diidentifikasi. Setiap klaster diwakili oleh satu garis berwarna yang membentuk poligon tertutup, memperlihatkan karakteristik khas tiap kelompok berdasarkan nilai relatif dari kelima variabel tersebut. Poligon yang lebih besar mengindikasikan nilai variabel yang lebih tinggi, sedangkan poligon yang kecil mencerminkan nilai yang lebih rendah. Klaster 1 (biru) secara konsisten menunjukkan nilai tertinggi di seluruh variabel, yang mengindikasikan bahwa area yang termasuk dalam klaster ini memiliki kualitas air yang cenderung buruk, dengan kandungan padatan tersuspensi (TSS), padatan terlarut (TDS), konduktivitas listrik (EC), dan kandungan klorofil-a (CHLA) yang tinggi, serta pH yang relatif tinggi dibandingkan klaster lain. Klaster 2 (oranye), sebaliknya, memiliki nilai variabel yang jauh lebih rendah, menunjukkan kondisi kualitas air yang relatif lebih baik di antara semua klaster. Klaster 3 (hijau) dan Klaster 4 (merah) berada di tengah-tengah antara Klaster 1 dan 2, dengan Klaster 3 cenderung lebih tinggi dari Klaster 4 pada hampir semua variabel. Sementara itu, Klaster 5 (ungu) merupakan klaster dengan nilai variabel paling rendah secara ekstrem.
+            Namun, berdasarkan peta dan radar chart, hasil ini menunjukkan beberapa keterbatasan, yang menandakan bahwa metode ini belum berhasil merepresentasikan kondisi kualitas air secara optimal di wilayah studi. Pertama, berdasarkan radar chart, Klaster 3 memiliki nilai rata-rata variabel yang tergolong tinggi, tidak jauh berbeda dengan Klaster 1. Namun secara spasial, Klaster 3 mendominasi badan sungai utama, yang berarti sungai digabung dalam satu klaster, sehingga kurang mencerminkan karakteristik airnya.          
           </p>
         </>
       )
@@ -451,7 +451,7 @@ speech:
 
           {/* PENJELASAN GAMBAR 2 */}
           <p>
-            Radar chart di atas menunjukkan hasil clustering menggunakan Fuzzy C-Means (FCM) dengan dua klaster berdasarkan parameter kualitas air. Klaster 1 (ditampilkan dalam warna biru) Klaster 1 menunjukkan nilai yang lebih tinggi pada semua variabel, yang mencerminkan air dengan kandungan tingkat keasaman yang lebih tinggi, padatan tersuspensi yang lebih tinggi, padatan terlarut yang lebih tinggi, aktivitas fitoplankton atau alga yang lebih tinggi, dan konsentrasi garam terlarut yang lebih tinggi. Sementara itu, Klaster 2 (warna oranye) menunjukkan nilai yang relatif rendah pada semua variabel, yang mencerminkan air dengan kandungan tingkat keasaman yang lebih rendah, padatan tersuspensi yang lebih rendah, padatan terlarut yang lebih rendah, aktivitas fitoplankton atau alga yang lebih rendah, dan konsentrasi garam terlarut yang lebih rendah.          
+            Radar chart di atas menunjukkan hasil clustering menggunakan Fuzzy C-Means (FCM) dengan dua klaster berdasarkan variabel kualitas air. Klaster 1 (ditampilkan dalam warna biru) Klaster 1 menunjukkan nilai yang lebih tinggi pada semua variabel, yang mencerminkan air dengan kandungan tingkat keasaman yang lebih tinggi, padatan tersuspensi yang lebih tinggi, padatan terlarut yang lebih tinggi, aktivitas fitoplankton atau alga yang lebih tinggi, dan konsentrasi garam terlarut yang lebih tinggi. Sementara itu, Klaster 2 (warna oranye) menunjukkan nilai yang relatif rendah pada semua variabel, yang mencerminkan air dengan kandungan tingkat keasaman yang lebih rendah, padatan tersuspensi yang lebih rendah, padatan terlarut yang lebih rendah, aktivitas fitoplankton atau alga yang lebih rendah, dan konsentrasi garam terlarut yang lebih rendah.          
           </p>
         </>
       )
@@ -500,7 +500,7 @@ speech:
 
           {/* PENJELASAN GAMBAR 2 */}
         <p style={{ marginBottom: '16px' }}>
-          Radar chart pada Gambar 23 menyajikan visualisasi komparatif terhadap lima kategori indeks kualitas air (WAWQI) berdasarkan lima parameter utama, yakni pH, Total Suspended Solids (TSS), Total Dissolved Solids (TDS), Electrical Conductivity (EC), dan Chlorophyll-a (CHLA). Setiap kategori kualitas air yaitu Sangat Baik, Baik, Buruk, Sangat Buruk, dan Tidak Layak untuk Dikonsumsi memiliki karakteristik nilai rata-rata parameter yang berbeda, yang menggambarkan kondisi ekologis dan potensi pencemaran dari badan air yang diamati. 
+          Radar chart pada Gambar 23 menyajikan visualisasi komparatif terhadap lima kategori indeks kualitas air (WAWQI) berdasarkan lima variabel utama, yakni pH, Total Suspended Solids (TSS), Total Dissolved Solids (TDS), Electrical Conductivity (EC), dan Chlorophyll-a (CHLA). Setiap kategori kualitas air yaitu Sangat Baik, Baik, Buruk, Sangat Buruk, dan Tidak Layak untuk Dikonsumsi memiliki karakteristik nilai rata-rata variabel yang berbeda, yang menggambarkan kondisi ekologis dan potensi pencemaran dari badan air yang diamati. 
         </p>
 
         <p style={{ marginBottom: '16px' }}>
@@ -508,11 +508,11 @@ speech:
 	      </p>
 
         <p style={{ marginBottom: '16px' }}>
-          <b>Kategori Baik</b> menunjukkan pola peningkatan nilai pada beberapa parameter dibandingkan kategori sebelumnya. Electrical Conductivity (EC) mengalami peningkatan ringan, yang menunjukkan mulai adanya peningkatan konsentrasi ion-ion terlarut. TSS juga menunjukkan sedikit kenaikan, mengindikasikan peningkatan jumlah partikel padat tersuspensi, meskipun belum mengganggu secara signifikan kualitas air. Nilai TDS juga mengalamai kenaikan. Nilai pH cenderung sedikit meningkat namun tetap dalam kisaran netral hingga sedikit basa. Sementara itu, kadar CHLA masih rendah, menandakan bahwa belum terjadi peningkatan aktivitas fitoplankton yang berarti. Kategori ini mencerminkan perairan yang mulai terpapar tekanan lingkungan, namun belum mengalami degradasi kualitas air yang serius.
+          <b>Kategori Baik</b> menunjukkan pola peningkatan nilai pada beberapa variabel dibandingkan kategori sebelumnya. Electrical Conductivity (EC) mengalami peningkatan ringan, yang menunjukkan mulai adanya peningkatan konsentrasi ion-ion terlarut. TSS juga menunjukkan sedikit kenaikan, mengindikasikan peningkatan jumlah partikel padat tersuspensi, meskipun belum mengganggu secara signifikan kualitas air. Nilai TDS juga mengalamai kenaikan. Nilai pH cenderung sedikit meningkat namun tetap dalam kisaran netral hingga sedikit basa. Sementara itu, kadar CHLA masih rendah, menandakan bahwa belum terjadi peningkatan aktivitas fitoplankton yang berarti. Kategori ini mencerminkan perairan yang mulai terpapar tekanan lingkungan, namun belum mengalami degradasi kualitas air yang serius.
         </p>
 
         <p style={{ marginBottom: '16px' }}>
-          <b>Kategori Buruk</b> menunjukkan perubahan parameter yang lebih mencolok dibandingkan dua kategori sebelumnya. TSS mengalami peningkatan, yang menunjukkan bahwa badan air mulai mengalami gangguan fisik berupa kekeruhan tinggi. TDS juga menunjukkan akumulasi zat terlarut dalam jumlah yang lebih besar. Electrical Conductivity (EC) mengalami peningkatan ringan, yang menunjukkan mulai adanya peningkatan konsentrasi ion-ion terlarut. Nilai pH dan CHLA juga menunjukkan tren peningkatan, di mana kenaikan pH bisa mengindikasikan reaksi kimia tertentu atau masukan basa dari limbah, sementara peningkatan CHLA mencerminkan awal mula eutrofikasi akibat tingginya nutrien (misalnya nitrogen dan fosfor) yang mendukung pertumbuhan alga. Kondisi ini mengindikasikan badan air yang berisiko menurunkan daya dukung ekologis.        
+          <b>Kategori Buruk</b> menunjukkan perubahan variabel yang lebih mencolok dibandingkan dua kategori sebelumnya. TSS mengalami peningkatan, yang menunjukkan bahwa badan air mulai mengalami gangguan fisik berupa kekeruhan tinggi. TDS juga menunjukkan akumulasi zat terlarut dalam jumlah yang lebih besar. Electrical Conductivity (EC) mengalami peningkatan ringan, yang menunjukkan mulai adanya peningkatan konsentrasi ion-ion terlarut. Nilai pH dan CHLA juga menunjukkan tren peningkatan, di mana kenaikan pH bisa mengindikasikan reaksi kimia tertentu atau masukan basa dari limbah, sementara peningkatan CHLA mencerminkan awal mula eutrofikasi akibat tingginya nutrien (misalnya nitrogen dan fosfor) yang mendukung pertumbuhan alga. Kondisi ini mengindikasikan badan air yang berisiko menurunkan daya dukung ekologis.        
         </p>
 
         <p style={{ marginBottom: '16px' }}>
@@ -520,7 +520,7 @@ speech:
         </p>
 
         <p style={{ marginBottom: '16px' }}>
-          <b>Kategori Tidak Layak untuk Dikonsumsi</b> merupakan kondisi kualitas air terburuk dalam klasifikasi ini, dengan hampir seluruh parameter menunjukkan nilai ekstrem. TSS dan TDS berada pada level tertinggi, menandakan kombinasi dari kekeruhan dan kandungan zat terlarut yang sangat tinggi. Kadar pH berada pada tingkat tertinggi, yang menunjukkan ketidakseimbangan kimia air yang dapat membahayakan organisme akuatik maupun kesehatan manusia. CHLA mengalami lonjakan paling tinggi, menjadi indikator utama dari eutrofikasi. EC menunjukkan kenaikan signifikan, yang menunjukkan peningkatan konsentrasi ion-ion terlarut yang sangat tinggi. Kombinasi parameter ini menggambarkan air yang sangat tercemar, sehingga air dalam kategori ini dinyatakan tidak layak untuk dikonsumsi atau digunakan untuk keperluan dasar manusia.
+          <b>Kategori Tidak Layak untuk Dikonsumsi</b> merupakan kondisi kualitas air terburuk dalam klasifikasi ini, dengan hampir seluruh variabel menunjukkan nilai ekstrem. TSS dan TDS berada pada level tertinggi, menandakan kombinasi dari kekeruhan dan kandungan zat terlarut yang sangat tinggi. Kadar pH berada pada tingkat tertinggi, yang menunjukkan ketidakseimbangan kimia air yang dapat membahayakan organisme akuatik maupun kesehatan manusia. CHLA mengalami lonjakan paling tinggi, menjadi indikator utama dari eutrofikasi. EC menunjukkan kenaikan signifikan, yang menunjukkan peningkatan konsentrasi ion-ion terlarut yang sangat tinggi. Kombinasi variabel ini menggambarkan air yang sangat tercemar, sehingga air dalam kategori ini dinyatakan tidak layak untuk dikonsumsi atau digunakan untuk keperluan dasar manusia.
         </p>
 
         </>
@@ -704,14 +704,16 @@ const goToStep = (index) => {
     <nav className={`nav-links ${isMenuOpen ? 'open' : ''}`}>
       {steps.map((step, i) => (
         <a
-          key={i}
-          onClick={() => goToStep(i)}
-          aria-current={currentStep === i ? 'step' : undefined}
-          href="#!"
-          role="button"
-        >
-          {['Beranda', 'Batanghari', 'Masalah', 'Lokasi', 'Metode', 'Variabel', 'Hasil'][i]}
-        </a>
+  key={i}
+  href={`#${['beranda', 'batanghari', 'masalah', 'lokasi', 'metode', 'variabel', 'hasil'][i]}`}
+  onClick={(e) => {
+    e.preventDefault();
+    window.location.hash = ['beranda', 'batanghari', 'masalah', 'lokasi', 'metode', 'variabel', 'hasil'][i];
+    goToStep(i);
+  }}
+>
+  {['Beranda', 'Batanghari', 'Masalah', 'Lokasi', 'Metode', 'Variabel', 'Hasil'][i]}
+</a>
       ))}
     </nav>
   </div>
