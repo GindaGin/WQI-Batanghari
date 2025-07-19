@@ -563,7 +563,18 @@ const chatDialogs = [
 
 const Scrollytelling = () => {
   const swiperRef = useRef(null);
-  const [currentStep, setCurrentStep] = useState(0);
+  // const [currentStep, setCurrentStep] = useState(0); nanti aktifin lagi
+
+  const getInitialStepFromHash = () => {
+  const hash = window.location.hash.replace('#', '').toLowerCase();
+  const routes = ['beranda', 'batanghari', 'masalah', 'lokasi', 'metode', 'variabel', 'hasil'];
+  const index = routes.indexOf(hash);
+  return index !== -1 ? index : 0;
+};
+
+const [currentStep, setCurrentStep] = useState(getInitialStepFromHash());
+
+
   const [chatIndex, setChatIndex] = useState(0);
   const [chatFinished, setChatFinished] = useState(false);
   const [typedText, setTypedText] = useState('');
@@ -658,15 +669,28 @@ const handleChatClick = () => {
 };
 
 
+// const goToStep = (index) => {
+//   setCurrentStep(index);
+//   setChatIndex(0);
+//   setChatFinished(false);
+//   setTypedText('');
+//   setIsTyping(true);
+//   window.scrollTo(0, 0);
+//   setIsMenuOpen(false); // Menutup menu setelah memilih tautan
+// };
+
+
 const goToStep = (index) => {
   setCurrentStep(index);
   setChatIndex(0);
   setChatFinished(false);
   setTypedText('');
   setIsTyping(true);
+  window.location.hash = ['beranda', 'batanghari', 'masalah', 'lokasi', 'metode', 'variabel', 'hasil'][index];
   window.scrollTo(0, 0);
-  setIsMenuOpen(false); // Menutup menu setelah memilih tautan
+  setIsMenuOpen(false);
 };
+
 
 
 
